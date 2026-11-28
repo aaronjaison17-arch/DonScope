@@ -1,0 +1,24 @@
+bin/
+obj/
+dist/
+release/
+*.exe
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.res
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.suo
+.vs/
+
+# Seller secrets - NEVER commit or distribute these
+tools/keygen/private_key.hex
+tools/keygen/public_key.hex
+tools/keygen/obj/
+*.pfx
+*.p12

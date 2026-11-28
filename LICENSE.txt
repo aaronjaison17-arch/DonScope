@@ -1,0 +1,52 @@
+DonScope - End User License Agreement (EULA)
+
+Copyright (c) 2026 DonScope. All rights reserved.
+
+By installing, copying, or using DonScope (the "Software"), you agree to this
+End User License Agreement. If you do not agree, do not install or use the
+Software.
+
+1. License grant
+   Subject to your compliance with this Agreement and your purchase of a valid
+   license key, you are granted a non-exclusive, non-transferable, perpetual
+   (unless your key states an expiry) license to install and use the Software on
+   devices you own or control, for your personal or internal business use.
+
+2. License keys
+   The Software requires a valid license key issued by the copyright holder or
+   an authorized reseller. Keys are personal to the named licensee and may not
+   be shared, resold, published, or transferred. Providing false information to
+   obtain a key, or circumventing the license mechanism, terminates this
+   license.
+
+3. Restrictions
+   You may not: (a) reverse engineer, decompile, or disassemble the Software
+   except where permitted by law; (b) remove or alter any copyright, trademark,
+   or license notices; (c) redistribute, sublicense, rent, or host the Software
+   for third parties; or (d) use the Software to violate any applicable law.
+
+4. Ownership
+   The Software is licensed, not sold. The copyright holder retains all title
+   and intellectual property rights in and to the Software.
+
+5. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+6. Limitation of liability
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE COPYRIGHT HOLDER SHALL NOT BE
+   LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR EXEMPLARY
+   DAMAGES ARISING OUT OF OR RELATING TO THE SOFTWARE OR ITS USE.
+
+7. Termination
+   This license terminates automatically if you breach any term. On termination
+   you must stop using and uninstall the Software.
+
+8. Miscellaneous
+   This Agreement is governed by the laws of the jurisdiction in which the
+   copyright holder is established, without regard to conflict-of-law rules.
+   If any provision is held unenforceable, the remainder remains in effect.
+
+For licensing, support, or to purchase additional keys, contact the reseller
+from whom you obtained DonScope.
